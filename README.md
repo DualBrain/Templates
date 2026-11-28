@@ -30,4 +30,4 @@ dotnet pack -c Release -o artifacts
 ./test-templates.sh artifacts         # installs the package in a scratch location, creates each template and builds it
 ```
 
-Pushing a tag such as `v0.1.1` publishes the package to nuget.org (trusted publishing; see `.github/workflows/release.yml`).
+Pushing a tag such as `v0.1.2` publishes the package to nuget.org (trusted publishing; see `.github/workflows/release.yml`).

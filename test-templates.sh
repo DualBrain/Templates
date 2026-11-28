@@ -13,12 +13,15 @@ package="$(ls "$packages"/DualBrain.Templates.*.nupkg | head -n 1)"
 dotnet new install "$package" --debug:custom-hive "$hive"
 
 for template in qb-text qb-graphics; do
-  echo "=== $template"
-  dotnet new "$template" -n "Test_${template//-/_}" -o "$work/$template" --debug:custom-hive "$hive"
-  if [ -n "$extra_source" ]; then
-    dotnet build "$work/$template" -p:RestoreAdditionalProjectSources="$extra_source"
-  else
-    dotnet build "$work/$template"
-  fi
+  for lang in VB "Visual Basic"; do
+    echo "=== $template ($lang)"
+    out="$work/$template-${lang// /}"
+    dotnet new "$template" --language "$lang" -n "Test_${template//-/_}" -o "$out" --debug:custom-hive "$hive"
+    if [ -n "$extra_source" ]; then
+      dotnet build "$out" -p:RestoreAdditionalProjectSources="$extra_source"
+    else
+      dotnet build "$out"
+    fi
+  done
 done
 echo "All templates built."

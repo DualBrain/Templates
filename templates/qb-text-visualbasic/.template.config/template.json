@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Cory Smith",
+  "classifications": [ "Console", "QBasic", "QB.Compatibility" ],
+  "identity": "DualBrain.Templates.QB.Text.VisualBasic",
+  "groupIdentity": "DualBrain.Templates.QB.Text",
+  "name": "QB.Compatibility text program",
+  "description": "A QBasic-style Visual Basic console program that uses QB.Compatibility (PRINT, INPUT, LOCATE, files, sound).",
+  "shortName": "qb-text",
+  "tags": {
+    "language": "Visual Basic",
+    "type": "project"
+  },
+  "sourceName": "QBProgram",
+  "preferNameDirectory": true,
+  "defaultName": "QBProgram",
+  "sources": [ { "source": "../qb-text/", "target": "./", "exclude": [ ".template.config/**", "bin/**", "obj/**" ] } ]
+}

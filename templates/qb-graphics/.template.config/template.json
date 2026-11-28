@@ -3,11 +3,12 @@
   "author": "Cory Smith",
   "classifications": [ "Console", "QBasic", "QB.Compatibility", "Graphics" ],
   "identity": "DualBrain.Templates.QB.Graphics",
+  "groupIdentity": "DualBrain.Templates.QB.Graphics",
   "name": "QB.Compatibility graphics program",
   "description": "A QBasic-style Visual Basic program that draws in an SDL2 window with QB.Compatibility (SCREEN, PSET, LINE, CIRCLE, PAINT).",
   "shortName": "qb-graphics",
   "tags": {
-    "language": "Visual Basic",
+    "language": "VB",
     "type": "project"
   },
   "sourceName": "QBProgram",
