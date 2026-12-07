@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- WinExe: the game has a window of its own and no console. Change it to Exe to also have a console (for Console.WriteLine). -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>VbpgeGame</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose: remove these to be warned about them. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="*" />
+  </ItemGroup>
+</Project>

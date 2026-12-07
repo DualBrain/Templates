@@ -1,7 +1,7 @@
 {
   "$schema": "http://json.schemastore.org/template",
   "author": "Cory Smith",
-  "classifications": [ "Console", "QBasic", "QB.Compatibility" ],
+  "classifications": [ "Console", "Windows", "Linux", "macOS", "QBasic", "QB.Compatibility" ],
   "identity": "DualBrain.Templates.QB.Text.VisualBasic",
   "groupIdentity": "DualBrain.Templates.QB.Text",
   "name": "QB.Compatibility text program",

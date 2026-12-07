@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Cory Smith",
+  "classifications": [ "Desktop", "Windows", "Linux", "vbPGE", "Graphics", "Game" ],
+  "identity": "DualBrain.Templates.VbPge.VisualBasic",
+  "groupIdentity": "DualBrain.Templates.VbPge",
+  "name": "vbPixelGameEngine game",
+  "description": "A Visual Basic game or graphics program on vbPixelGameEngine, in a window: the olcPixelGameEngine style of OnUserCreate and OnUserUpdate.",
+  "shortName": "vbpge",
+  "tags": {
+    "language": "Visual Basic",
+    "type": "project"
+  },
+  "sourceName": "VbpgeGame",
+  "preferNameDirectory": true,
+  "defaultName": "VbpgeGame",
+  "sources": [ { "source": "../vbpge/", "target": "./", "exclude": [ ".template.config/**", "bin/**", "obj/**" ] } ]
+}

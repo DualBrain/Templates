@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Cory Smith",
+  "classifications": [ "Web", "WebAssembly", "vbPGE", "Graphics", "Game" ],
+  "identity": "DualBrain.Templates.VbPge.Wasm.VisualBasic",
+  "groupIdentity": "DualBrain.Templates.VbPge.Wasm",
+  "name": "vbPixelGameEngine web game",
+  "description": "A Visual Basic game or graphics program on vbPixelGameEngine that runs in a web page, on .NET's WebAssembly runtime.",
+  "shortName": "vbpge-wasm",
+  "tags": {
+    "language": "Visual Basic",
+    "type": "project"
+  },
+  "sourceName": "VbpgeGame",
+  "preferNameDirectory": true,
+  "defaultName": "VbpgeGame",
+  "sources": [ { "source": "../vbpge-wasm/", "target": "./", "exclude": [ ".template.config/**", "bin/**", "obj/**" ] } ]
+}

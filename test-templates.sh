@@ -12,15 +12,17 @@ hive="$work/hive"
 package="$(ls "$packages"/DualBrain.Templates.*.nupkg | head -n 1)"
 dotnet new install "$package" --debug:custom-hive "$hive"
 
-for template in qb-text qb-graphics; do
+for template in qb-text qb-graphics vbpge vbpge-wasm vbpge-cross; do
   for lang in VB "Visual Basic"; do
     echo "=== $template ($lang)"
     out="$work/$template-${lang// /}"
     dotnet new "$template" --language "$lang" -n "Test_${template//-/_}" -o "$out" --debug:custom-hive "$hive"
+    target="$out"
+    [ -f "$out"/*.slnx ] && target="$(ls "$out"/*.slnx)"
     if [ -n "$extra_source" ]; then
-      dotnet build "$out" -p:RestoreAdditionalProjectSources="$extra_source"
+      dotnet build "$target" -p:RestoreAdditionalProjectSources="$extra_source"
     else
-      dotnet build "$out"
+      dotnet build "$target"
     fi
   done
 done

@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Cory Smith",
+  "classifications": [ "Desktop", "Web", "Windows", "Linux", "WebAssembly", "vbPGE", "Graphics", "Game" ],
+  "identity": "DualBrain.Templates.VbPge.Cross.VisualBasic",
+  "groupIdentity": "DualBrain.Templates.VbPge.Cross",
+  "name": "vbPixelGameEngine cross-platform game",
+  "description": "A Visual Basic game on vbPixelGameEngine for Windows, Linux and the web: the game in a shared library, with a window project and a WebAssembly project to run it.",
+  "shortName": "vbpge-cross",
+  "tags": {
+    "language": "Visual Basic",
+    "type": "project"
+  },
+  "sourceName": "VbpgeGame",
+  "preferNameDirectory": true,
+  "defaultName": "VbpgeGame",
+  "sources": [ { "source": "../vbpge-cross/", "target": "./", "exclude": [ ".template.config/**", "bin/**", "obj/**" ] } ]
+}

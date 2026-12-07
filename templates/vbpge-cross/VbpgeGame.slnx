@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="VbpgeGame/VbpgeGame.vbproj" />
+  <Project Path="VbpgeGame.Desktop/VbpgeGame.Desktop.vbproj" />
+  <Project Path="VbpgeGame.Web/VbpgeGame.Web.vbproj" />
+</Solution>
